@@ -17,7 +17,7 @@ I ask what capabilities enable models to operate in the world and create real va
 💡<em>Highlights</em>
 - 35 publications including 24 as first author in top conferences.
 - Active academic service including over 100 peer reviews for top conferences and journals.
-- Innovation outputs including 39 granted patents as first inventor.
+- Innovation outputs including 40 granted patents as first inventor.
 - Industry experience at Microsoft Research Asia, TikTok.
 - Founded [ModelsLive Inc.](https://modelslive.org) with three live products: ThuRunel, Ottilie, and Ekova.
 
