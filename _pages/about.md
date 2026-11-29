@@ -25,6 +25,7 @@ I ask what capabilities enable models to operate in the world and create real va
 ## News
 
 <div class="news-scroll" style="height:25.5rem; overflow-y:auto; border:1px solid rgba(0,0,0,0.08); border-radius:12px; padding:0.75rem 1rem; background:rgba(0,0,0,0.015); line-height:1.8; font-size:0.92rem;"><style>.news-scroll p { margin: 0 0 0.3rem 0; }</style>
+<p>🌍 <em>[Nov 29, 2026] Launched <strong>WorldGen</strong>: explorable AI-generated worlds in three series, Spacetime Edge, Arcadia and 4D Visitors. [<a href="https://yukyin.github.io/worldgen/">WorldGen</a>]</em></p>
 <p>🚀 <em>[Sep 28, 2026] All three <strong>ModelsLive</strong> products are now live: <strong>ThuRunel</strong>, <strong>Ottilie</strong>, and <strong>Ekova</strong>.</em></p>
 <p>🛠️ <em>[Jun 28, 2026] Released <strong>CitationMapGenerator</strong> — a citation impact map generator that visualizes your Google Scholar citations on a world map. [<a href="https://github.com/Yukyin/CitationMapGenerator">Code</a>]</em></p>
 <p>🛠️ <em>[Jun 17, 2026] Released <strong>RemixFig</strong> — a prompt-based tool that converts AI-generated diagram PNGs into fully editable slides. [<a href="https://github.com/Yukyin/RemixFig">Code</a>]</em></p>
