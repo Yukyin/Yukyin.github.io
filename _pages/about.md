@@ -31,7 +31,7 @@ I ask what capabilities enable models to operate in the world and create real va
 <p>🛠️ <em>[Jun 28, 2026] Released <strong>CitationMapGenerator</strong> — a citation impact map generator that visualizes your Google Scholar citations on a world map. [<a href="https://github.com/Yukyin/CitationMapGenerator">Code</a>]</em></p>
 <p>🛠️ <em>[Jun 17, 2026] Released <strong>RemixFig</strong> — a prompt-based tool that converts AI-generated diagram PNGs into fully editable slides. [<a href="https://github.com/Yukyin/RemixFig">Code</a>]</em></p>
 <p>🏢 <em>[Jun 12, 2026] Founded <strong>ModelsLive Inc.</strong> — a milestone on the path from research to product! [<a href="https://modelslive.org">ModelsLive</a>]</em></p>
-<p>🧬 <em>[Apr 8, 2026] Released <strong>CUT&amp;Tag Agent</strong> — an AI-powered epigenomic pipeline assistant that converts CUT&amp;Tag tutorials into interactive agentic workflows. [<a href="https://github.com/Yukyin/cuttag-agent">CUT&amp;Tag Agent</a>]</em></p>
+<p>🧬 <em>[Apr 8, 2026] Released <strong>CUT&amp;Tag Agent</strong> — an AI-powered epigenomic pipeline assistant that converts CUT&amp;Tag tutorials into interactive agentic workflows. [<a href="https://github.com/Yukyin/cuttag-agent">Code</a>]</em></p>
 <p>🔐 <em>[Jan 05, 2026] Released <strong>GPU Watchdog</strong> — a tiny HPC-friendly GPU usage watcher with email alerts. [<a href="https://github.com/Yukyin/gpu-watchdog">Code</a>]</em></p>
 <!-- Add new items as <p> tags here -->
 </div>
